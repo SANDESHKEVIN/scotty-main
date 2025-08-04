@@ -1,0 +1,317 @@
+body{
+  background-color: bisque;
+}
+
+
+
+.top-line{
+  background-color: rgb(123, 20, 20);
+  height: 25px;
+}
+.topDesign{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  justify-items: center;
+}
+.top-img{
+  height: 80px;
+  padding-top: 20px;
+}
+h1{
+  justify-content: center;
+  justify-items: center;
+  font-size: 45px;
+  padding-left: 35px;
+}
+.buttons{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  justify-items: center;
+}
+.buttonDesign{
+  border: none;
+  font-size: 17px;
+  cursor: pointer;
+  position: relative;
+  justify-content: space-evenly;
+  padding: 10px 15px;
+  justify-content: center;
+  justify-items: center;
+  background-color: bisque;
+}
+ .mid-img-desing{
+  width: 100%;
+ }
+ .box-text{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: center;
+  justify-items: center;
+  padding: 15px;
+  
+ }
+ nav{
+  border-radius: 20px;
+  border: 7px solid rgb(199, 64, 64);
+  width: 500px;
+
+  
+ }
+ h3,p{
+  padding-left: 10px;
+ }
+h3{
+  color: red;
+}
+a:hover{
+  text-decoration: underline;
+}
+a{
+  text-decoration: none;
+  color: black;
+  padding: 10px 10px;
+
+}
+.noUnder:hover{
+  text-decoration: none;
+}
+footer{
+  display: flex;
+  background-color:rgb(196, 75, 75);
+  height: 30px;
+  justify-content: center;
+  justify-items: center;
+  justify-content: space-evenly;
+  padding: 10px 10px;
+}
+
+.buttonDesign:hover{
+  color: rgb(84, 78, 78);
+  
+}
+.buttonDesign::before{
+  content: '';
+  position: absolute;
+  bottom: -0px;
+  left: 0;
+  width: 0%;
+  height: 5px;
+  background-color: red;
+  transition: all 0.5s ease;
+}
+.buttonDesign:hover::before{
+  width: 100%;
+}
+
+.setup-box-img{
+  border: 2px solid red;
+  width: 365px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  border-radius: 10px;
+  align-content: space-evenly;
+  justify-content: center;
+  justify-items: center;
+  
+}
+.img-front{
+  border: none;
+  cursor: pointer;
+  border-radius: 20px;
+}
+.shirts-img{
+  height: 400px;
+  width: 345px;
+  align-items: center;
+  align-content: center;
+}
+.Tag{
+  font-size: 24px;
+  font-weight: bold;
+  color: red;
+}
+.coloNum{
+  font-size: 15px;
+}
+.bottom-button-setup{
+  display: flex;
+  justify-content: center;
+  justify-items: center;
+  gap: 20px;
+  padding-bottom: 7px;
+}
+.quickButton,.seeButton{
+  padding: 10px 10px;
+  border: none;
+  border-radius: 15px;
+  background-color: rgb(226, 76, 76);
+  color: white;
+  cursor: pointer;
+}
+.whole-setup{
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  border: 0;
+justify-content: space-between;
+gap: 25px;
+padding-left: 60px;
+padding-right: 100px;
+
+
+}
+.setQuick{
+  display: flex;
+  
+  justify-content: center;
+  justify-items: center;
+  padding: 20px 50px;
+  background-color: rgb(220, 212, 220);
+  padding-bottom: 5px;
+}
+.quickSetImg{
+  display: flex;
+  height: 200px;
+}
+.desQuick{
+  padding:  20px;
+
+}
+h4{
+  font-size: 20px;
+  color: red;
+}
+.price,.descriptionView{
+  color: red;
+  font-size: 15px;
+}
+.quickClose{
+  border: none;
+  border-radius: 10px;
+  padding: 5px 10px;
+  font-size: 15px;
+  background-color: red;
+  color: white;
+  cursor: pointer;
+}
+
+.topName{
+  font-size: 30px;
+  font-weight: bold;
+}
+.setdetails{
+  display: flex;
+  justify-content: center;
+  justify-items: center;
+  margin: auto;
+  padding-bottom: 25px;
+}
+.button-with-details{
+  padding-top: 100px;
+  padding-left: 25px;
+  width: 500px;
+}
+.price-details{
+  font-size: 27px;
+  color: red;
+}
+
+.dex-details{
+  font-size: 17px;
+  color: rgb(185, 41, 41);
+}
+.front-button,.back-button,.white,.blue,.green,.yellow,.red,.pink{
+  border: none;
+  font-size: 14px;
+  padding: 10px 10px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+.front-button,.back-button{
+  background-color: red;
+  color: white;
+}
+.front-button:hover,.back-button:hover{
+  background-color: white;
+  border:1px solid red;
+  color: red;
+}
+.white:hover{
+  background-color: black;
+  color: white;
+}
+.blue{
+  color: blue;
+  border: 1px blue solid;
+}
+.blue:hover{
+  background-color: blue;
+  color: white;
+}
+
+.green{
+  color: green;
+  border: 1px green solid;
+}
+.green:hover{
+  background-color: green;
+  color: white;
+}
+
+.yellow{
+  color: rgb(112, 112, 19);
+  border: 1px rgb(112, 112, 19) solid;
+}
+.yellow:hover{
+  background-color: yellow;
+  color: black;
+}
+
+.red{
+  color: red;
+  border: 1px red solid;
+}
+.red:hover{
+  background-color: red;
+  color: white;
+}
+
+.pink{
+  color:rgb(223, 56, 84);
+  border: 1px rgb(223, 56, 84) solid;
+}
+.pink:hover{
+  background-color: rgb(223, 56, 84);
+  color: pink;
+}
+
+.notImplemend{
+  background-color: white;
+}
+
+
+.imgscotty{
+  width: 30%;
+}
+.scotty-img{
+  display: flex;
+  justify-content: center;
+  justify-items: center;
+  opacity: 0.3;
+  margin: 0;
+ 
+}
+span{
+  margin: 0;
+  font-size: clamp(1.8rem, 1vw, 5rem);
+  opacity: 0.5;
+  display: flex;
+  justify-content: center;
+  justify-items: center;
+  padding: min(30px, 8%);
+
+}
